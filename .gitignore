@@ -1,0 +1,22 @@
+# Python generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info/
+
+# Virtual environment (all packages installed by uv sync)
+.venv/
+
+# Environment variables — NEVER commit this, it contains secrets
+.env
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Editor-specific
+.idea/
+.vscode/
+*.swp
